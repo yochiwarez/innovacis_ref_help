@@ -33,8 +33,9 @@ http://localhost:57920/GestionTiempo/GestionTiempo/Seg_RolAcceso
 
 Empresa: FAZYLNET
 Rol: FINANZAS - ADMINISTRADOR // esto es los mas importante 
-Principal: Finanzas_FlujoCajaConcepto // esto es como se mostrara en el menu
-Secundario: vacio
+Principal: Finanzas_FlujoCajaConcepto // esto es como se mostrara en el menu; 
+
+Secundario: F015
 Codigo: vacío
 Valor: vacío
 Guardar
